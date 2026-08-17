@@ -1,6 +1,6 @@
 # Vincent Chong
 
-Engineer — data governance and AI in financial services.
+Engineer — data control and AI in financial services.
 PhD, Information Sciences (Tohoku University, Japan); JLPT N2.
 
 ## Selected repos
